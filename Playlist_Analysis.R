@@ -87,7 +87,7 @@ for(i in 1:50){
     req_headers(
       `Content-Type` = "application/json",
       `x-rapidapi-host` = "spotify-audio-features-track-analysis.p.rapidapi.com",
-      `x-rapidapi-key` = "f8a1f5d52dmsh21ca7ed14bfc891p1511e1jsna51a2b075855",
+      `x-rapidapi-key` = "your rapid api key",
     ) |>
     req_perform() |>
     resp_body_json()
@@ -114,7 +114,7 @@ for(i in 1:50){
     req_headers(
       `Content-Type` = "application/json",
       `x-rapidapi-host` = "spotify-audio-features-track-analysis.p.rapidapi.com",
-      `x-rapidapi-key` = "f8a1f5d52dmsh21ca7ed14bfc891p1511e1jsna51a2b075855",
+      `x-rapidapi-key` = "your rapid api key",
     ) |>
     req_perform() |>
     resp_body_json()
