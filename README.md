@@ -2,24 +2,23 @@
 
 A comparative R analysis of Spotify playlist tracks from **Radiohead** and **Taylor Swift**. The script retrieves playlist metadata and audio features, then creates a radar chart, grouped bar chart, and energy-versus-valence scatter plot.
 
-## Features
+## 📍Features
 
 - Authenticates with the Spotify Web API.
 - Fetches up to 50 tracks from each playlist.
 - Builds tidy data frames containing track metadata and audio features.
-- Removes ZAYN's featured tracks from the Taylor Swift playlist data frame.
 - Summarizes average audio features by artist.
 - Generates visualizations comparing both artists:
   - Radar chart of average audio profiles
   - Bar chart of mean feature values
   - Scatter plot of energy against valence
 
-## Repository files
+## 📁Repository files
 
 - `Playlist_Analysis.R` — Spotify authentication, API requests, data preparation, and visualizations.
 - `README.md` — Project documentation.
 
-## Requirements
+## 📋Requirements
 
 Install R and the following R packages:
 
@@ -32,7 +31,7 @@ You will need:
 - A Spotify Developer application with a client ID and client secret.
 - Access to the RapidAPI endpoint used to retrieve Spotify audio features.
 
-## Spotify setup
+## 🏗️Spotify setup
 
 1. Create an app in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard).
 2. Add an appropriate redirect URI to your Spotify app.
@@ -49,7 +48,7 @@ The script requests Spotify authorization for private and collaborative playlist
 scope = "playlist-read-private playlist-read-collaborative"
 ```
 
-## RapidAPI setup
+## 🎢RapidAPI setup
 
 The script sends track IDs to the Spotify audio-features Track Analysis API hosted on RapidAPI. Add your own RapidAPI key and do not commit it to source control.
 
@@ -65,7 +64,7 @@ Then replace the hard-coded header value in the script with:
 `x-rapidapi-key` = Sys.getenv("RAPIDAPI_KEY")
 ```
 
-## Running the analysis
+## 🏃‍♂️Running the analysis
 
 From R or RStudio:
 
@@ -75,7 +74,7 @@ source("Playlist_Analysis.R")
 
 The script authenticates with Spotify, retrieves the two playlists, combines the returned track and feature data, and creates the plots in your R graphics device.
 
-## Customizing the playlists
+## 💿Customizing the playlists
 
 Change the playlist IDs in these requests:
 
@@ -90,7 +89,7 @@ The script currently analyzes:
 
 You can also adjust the artist/feature labels and display colors in the visualization section.
 
-## Audio feature charts
+## 📊Audio feature charts
 
 The radar chart and bar chart compare these features:
 
@@ -108,11 +107,7 @@ The scatter plot visualizes the relationship between energy and valence:
 - Higher energy indicates a more intense track.
 - Higher valence indicates a happier or more positive track.
 
-## Security note
-
-The current script contains a hard-coded RapidAPI key. Revoke or rotate it, remove it from the source file, and replace it with `Sys.getenv("RAPIDAPI_KEY")` before sharing or publishing the project.
-
-## Limitations
+## 🔒Limitations
 
 - The loops expect exactly 50 tracks to be returned for both playlists.
 - A short delay is included between RapidAPI calls, but API limits or network failures may still interrupt processing.
